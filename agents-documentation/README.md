@@ -31,10 +31,10 @@ Approved plans are kept in [plans/](plans/), named
   `ozo-almalinux-10-guest-ks.cfg` (AlmaLinux 10 guest). The lab VM's kickstart
   moved to `OZO-Lab` on 2026-12-09.
 
-Sibling library: `ozo-preseed-library` (`~/Git/Orchestrator/ozo-preseed-library`), the Debian preseeds, kept at parity with this one (D15).
+Sibling library: `OZO-Preseed-Library` (`~/Git/Orchestrator/OZO-Preseed-Library`), the Debian preseeds, kept at parity with this one (D15).
 
-Related repos: `ozo-virt-install` (creates guests from these kickstarts),
-`ozo-onezeroone-release` (One Zero One repository; not yet used by any kickstart).
+Related repos: `OZO-Virt-Install` (creates guests from these kickstarts),
+`OZO-OneZeroOne-Release` (One Zero One repository; not yet used by any kickstart).
 
 ## Project handoff rules
 

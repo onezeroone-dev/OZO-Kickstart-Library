@@ -1,6 +1,6 @@
 # OZO Kickstart Library
 
-The OZO Kickstart Library is a small collection of Anaconda kickstart files for unattended AlmaLinux installs. A kickstart file answers every question the AlmaLinux installer (Anaconda) would otherwise ask, so a machine installs from start to finish without anyone at the keyboard. It's the AlmaLinux counterpart of [the OZO Preseed Library](https://github.com/onezeroone-dev/ozo-preseed-library), which does the same for Debian.
+The OZO Kickstart Library is a small collection of Anaconda kickstart files for unattended AlmaLinux installs. A kickstart file answers every question the AlmaLinux installer (Anaconda) would otherwise ask, so a machine installs from start to finish without anyone at the keyboard. It's the AlmaLinux counterpart of [the OZO Preseed Library](https://github.com/onezeroone-dev/OZO-Preseed-Library), which does the same for Debian.
 
 The files are published examples, for people who run Linux virtual machines (guests) on a KVM host; some are linked from posts on [the One Zero One website](https://onezeroone.dev). **They're examples to learn from and a starting point for your own, more secure kickstart, not finished production files.** Read a file before you use it, and see [Before you use one for real](#before-you-use-one-for-real).
 
@@ -47,7 +47,7 @@ Point the installer at a kickstart by adding `inst.ks=` and the file's URL to th
 inst.ks=https://repositories.onezeroone.dev/ks/ozo-almalinux-10-guest-ks.cfg
 ```
 
-On a KVM host, pass the argument with `virt-install --extra-args`, or use [the ozo-virt-install project](https://github.com/onezeroone-dev/ozo-virt-install), which creates a guest from a configuration file that names the kickstart.
+On a KVM host, pass the argument with `virt-install --extra-args`, or use [the ozo-virt-install project](https://github.com/onezeroone-dev/OZO-Virt-Install), which creates a guest from a configuration file that names the kickstart.
 
 ### Passwords and first login
 

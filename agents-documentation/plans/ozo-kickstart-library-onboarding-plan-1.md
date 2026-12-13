@@ -9,7 +9,7 @@ guests, three Kubernetes lab nodes and one bare-metal mini PC. `ozo-virt-install
 creates KVM guests that install from a kickstart URL, and its example points at
 `https://repositories.onezeroone.dev/ks/`, so this repo is probably published
 there. None of the kickstarts install `onezeroone-release` yet, so guests don't
-get One Zero One packages (such as `ozo-znap-and-zhip` or `ozo-rdiff-backup`)
+get One Zero One packages (such as `ozo-znap-and-zhip` or `OZO-Rdiff-Backup`)
 automatically.
 
 ## (a) Read and understand

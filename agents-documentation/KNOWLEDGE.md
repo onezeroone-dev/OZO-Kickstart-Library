@@ -34,7 +34,7 @@ Labels: **Verified** (observed or tested, with evidence) · **Inferred**
 
   The full rule list and the known limits are in the root README's "What the tests check". The checks guard against honest mistakes, not hostile input (D15).
 - `.gitattributes` forces LF for `tests/**` and `*.cfg` (the index was already LF). Without it, `autocrlf=true` checks the shell script out with CRLF, which breaks `sh` in WSL. **Verified**.
-- Validation environment: WSL distro `AlmaLinux-10` (10.3) with `pykickstart-3.52.13-1.el10.alma.1`, `epel-release` and `ShellCheck-0.10.0-3.el10_0`. Run as root from Windows with no account: `wsl.exe -d AlmaLinux-10 -u root -- <cmd>`. The repo is at `/mnt/c/Users/aliev/Git/Orchestrator/ozo-kickstart-library`. Run it from PowerShell, because Git Bash mangles `/mnt/...` paths. The distro has no `git`. **Verified** (2026-12-04).
+- Validation environment: WSL distro `AlmaLinux-10` (10.3) with `pykickstart-3.52.13-1.el10.alma.1`, `epel-release` and `ShellCheck-0.10.0-3.el10_0`. Run as root from Windows with no account: `wsl.exe -d AlmaLinux-10 -u root -- <cmd>`. The repo is at `/mnt/c/Users/aliev/Git/Orchestrator/OZO-Kickstart-Library`. Run it from PowerShell, because Git Bash mangles `/mnt/...` paths. The distro has no `git`. **Verified** (2026-12-04).
 - Checks: `ksvalidator -e -v RHEL9 guest.onezeroone.dev-ks.cfg`, and `-v RHEL10` for the other two. `-e` treats deprecations as errors. Then extract each `%post` with pykickstart's parser and run `shellcheck -s bash` on it. All exit 0 as of 2026-12-04. **Verified**.
 - The PyPI pykickstart (3.78) differs from EL's (3.52); use the EL package for real results. **Verified** (versions).
 
